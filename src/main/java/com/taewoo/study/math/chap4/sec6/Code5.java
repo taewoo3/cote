@@ -1,7 +1,9 @@
 package com.taewoo.study.math.chap4.sec6;
 
 import java.util.Scanner;
-
+/*
+p.269, x, y 범위 오타 (10의 5승이 105라고 써져있음)
+ */
 public class Code5 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
